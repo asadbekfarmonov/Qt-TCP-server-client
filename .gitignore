@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Qt Creator user/machine files
+*.user
+*.pro.user
+*.creator.user
+*.autosave
+
+# CMake / Ninja
+CMakeCache.txt
+CMakeFiles/
+*.ninja
+*.ninja_deps
+*.ninja_log
+Makefile
+cmake-build-*/
+Testing/
+CTestTestfile.cmake
+install_manifest.txt
+
+# Project build dirs
+TCPClient/build/
+TCPServer/build/
+*/_autogen/
+
+# Qt generated / translations / bundles
+*_autogen/
+*.qrc.depends
+*.qm
+*.app
+*.log
